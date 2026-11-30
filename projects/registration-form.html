@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Oswald:wght@200..700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="./" aria-label="Carston Work Home Page">
+                    <img src="../img/CW_logo_base_black.png" height="32" alt="Carston Work" />
+                    <span class="font_Permanent d-none d-md-inline ms-4"><span class="fs-4">C</span>arston <span class="fs-4">W</span>ork</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbarSupportedContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="../index#projects_home_list">Design</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pages/about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pages/contact.html">Contact</a>
+                        </li>
+                        <!--
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Dropdown
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                        -->
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <section id="hero">
+            <div class="h6 text-center text-uppercase">Visual Design</div>
+            <h1>Hooking New Business</h1>
+            <div class="font_Garamond mb-3">Landing new clients with a modern, accessible, better-flowing look</div>
+        </section>
+        <section id="projects_home_list">
+            <div class="content_preview position-relative">
+                    <div class="h6 text-uppercase">The Scare</div>
+                    <h2>Retro... But in a Bad Way</h2>
+                    <p class="font_Garamond">
+                        Within one month, a single sales rep reported <code>(x)</code> demos being prematurely dropped by the propesctive client once they saw the outdated registration form for consumers.
+                        <br/><br/>
+                        What's more, the form failed <code>(x)</code> of the lowest-tier WCAG accessibility standards. The general layout and appearance of the form had not been considered for <span class="key_word">over a decade.</span> 
+                    </p>
+                
+                <img alt="Antiquated Registration Form" src="../img/reg_form_1.png" style="max-height: 400px; object-fit:contain;"/>
+            </div>
+            <div class="content_preview position-relative">
+                    <div class="h6 text-uppercase">The Make-Over</div>
+                    <h2>Collaboration with a Graphic Designer</h2>
+                    <p class="font_Garamond">
+                        The problem was first sent to a graphic designer to tackle. She provided the initial draft that serves as the foundation of the new look. I built upon her ideas and extrapolated the design for the checkout page, with a few tweaks here and there.
+                        <br/><br/>
+                        The <span class="key_word">biggest issue</span> with the old form was the lack of delineation between different sections of the form, with elements appearing and breaking the flow of the form. These interrupting elements were reworked to be wrapped inside UI structures such as <span class="key_word">tabs</span> and <span class="key_word">collapsing accordions</span> so the user is aware that elements will appear and disappear. With these structures in place, screen-reader aids also exist on the page to make those structures accessible.
+                    </p>
+                <video autoplay muted loop>
+                    <source src="../img/category_redesign.mp4"/>
+                </video>
+            </div>
+            <div class="content_preview position-relative">
+                    <div class="h6 text-uppercase">The Future</div>
+                    <h2>A Lasting Impact</h2>
+                    <p class="font_Garamond">
+                        This redesign is not yet live, but the CEO of the company approved the design with such enthusiatism that I have begun implementing this new look for <span class="key_word">the company's ticketing platform</span>.
+                        <br/><br/>
+                        I presented the rough draft of the ticketing redesign to the sales team. Their familiarity with many <span class="key_word">clients' needs produced valuable feedback</span> that I am implementing in the next draft.
+                        <br/><br/>
+                        My vision is for this new aesthetic to replace all purchase flows the company offers.
+                    </p>
+                
+                <!-- <img src="../img/excessive_price_labels_half.gif"/> -->
+                <video autoplay muted loop>
+                    <source src="../img/price_label_scroll.mp4" type="video/mp4" />
+                </video>
+            </div>
+            <!-- <div class="content_preview position-relative">
+                
+                    <div class="h6 text-uppercase">Ticket Pricing Flow</div>
+                    <h2>Solving the "Did I do it?" Problem</h2>
+                    <p>There was a problem, and I fixed it.</p>
+                
+                <img src="img/CW_logo_base_black.png"/>
+            </div>
+            <div class="content_preview">
+                
+                    <div class="h6 text-uppercase">Ticket Pricing Flow</div>
+                    <h2>Solving the "Did I do it?" Problem</h2>
+                    <p>There was a problem, and I fixed it.</p>
+                
+                <img src="img/CW_logo_base_black.png"/>
+            </div> -->
+        </section>
+    </main>
+
+    <footer class="p-3 mt-3 ">
+        <div class="container d-flex justify-content-between">
+            <div>Resume (WIP)</div>
+            <div>
+                Let's talk!
+                <br/>
+                <a href="mailto:carstonwork.ux@gmail.com" class="text-dark fs-3" aria-label="Email Carston Work"><i class="bi bi-envelope-fill" aria-hidden="true"></i></a>
+                &emsp;
+                <a href="https://www.linkedin.com/in/carstonwork" class="text-dark fs-3" aria-label="View LinkedIn Page"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            </div>
+            <div>
+                © 2026 Carston Work
+                <br/>
+                Based in Mountain Time Zone
+            </div>
+        </div>
+    </footer>
+
+    <!-- <script src="script.js"></script> -->
+</body>
+</html>

@@ -56,8 +56,17 @@ body {
     --bs-btn-disabled-border-color: var(--accent-color);
     --bs-gradient: none;
 }
+a:not(.btn) {
+    text-decoration-style: dashed;
+}
 header, footer {
     background-color: var(--secondary-alt);
+}
+footer {
+    font-family: var(--font-oswald);
+}
+footer * {
+    text-wrap: balance;
 }
 .btn {
     font-family: var(--font-oswald);
@@ -105,23 +114,23 @@ h6, .h6 {
     margin:  0;
     margin-bottom: 1rem;
 }
-#case_study_link {
 
-}
-
-.accent_underline {
+/* .accent_underline {
     position: relative;
+} */
+.accent_underline {
+    background-image: url("./img/underline.png");
+    background-size: 100% 20%;
+    background-repeat: no-repeat;
+    background-position: bottom;
 }
-.accent_underline::after {
-    display: block;
-    content: "";
-    position: absolute;
-    left: 0px;
-    right: 0px;
-    bottom: 5px;
-    height: 5px;
-    background-color: var(--accent-color);
-    clip-path: polygon(0% 20%, 10% 0%, 20% 40%, 30% 10%, 40% 50%, 50% 20%, 60% 60%, 70% 30%, 80% 70%, 90% 40%, 100% 80%, 100% 100%, 0% 100%);
+
+label {
+    font-family: var(--font-oswald);
+}
+.form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.25rem rgb(from var(--accent-color) r g b / 25%);
 }
 
 .content_preview {
@@ -144,15 +153,17 @@ h6, .h6 {
         max-width: 100%;
         width: max-content;
     }
-    p {
+    & > :is(p, div) {
         grid-area: d;
     }
-    img {
+    img, video {
         grid-area: b;
         width: 100%;
         background-color: var(--primary);
         border-radius: 8px;
         padding: 4px;
+        position: sticky;
+        top: 71px;
     }
     * {
         margin-bottom: 0;
@@ -172,6 +183,15 @@ h6, .h6 {
             "c" auto
             "b" auto
             "d" auto / 1fr;
+        width: 100%;
+
+        h2 {
+            width: 100%;
+        }
+        img, video {
+            position: relative;
+            top: 0px;
+        }
     }
 }
 
