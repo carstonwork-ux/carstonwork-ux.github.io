@@ -58,6 +58,7 @@ body {
 }
 a:not(.btn) {
     text-decoration-style: dashed;
+    text-underline-offset: 4px;
 }
 header, footer {
     background-color: var(--secondary-alt);
